@@ -216,3 +216,13 @@ No output indicates that the checked sensitive metadata fields were not detected
 ## Notes
 
 This repository is provided for anonymous editorial verification. The dataset is intended for academic review and research verification only.
+## Usage Statement
+
+This repository is provided solely for anonymous editorial verification and academic review of the submitted manuscript.
+
+The dataset may be accessed and downloaded by editors and reviewers for verification purposes only. Redistribution, republication, commercial use, or incorporation of this dataset into other public datasets, benchmarks, or derivative works is not permitted without explicit permission from the dataset owner.
+
+If permission is granted for academic use in the future, users should properly cite the associated manuscript and acknowledge the source of the dataset.
+
+No separate open-source license is granted for this dataset at this stage.
+
